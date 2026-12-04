@@ -29,6 +29,15 @@ public class LaserProjectile : MonoBehaviour
             return;
         }
 
+        BossController boss=other.GetComponentInParent<BossController>();
+
+        if(boss!=null)
+        {
+            boss.TakeDamage(10);
+            Destroy(gameObject);
+            return;
+        }
+
         Destroy(gameObject);
     }
 }
