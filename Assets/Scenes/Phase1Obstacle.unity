@@ -2314,7 +2314,7 @@ GameObject:
   - component: {fileID: 1215680095}
   - component: {fileID: 1215680094}
   - component: {fileID: 1215680093}
-  - component: {fileID: 1215680092}
+  - component: {fileID: 1215680097}
   m_Layer: 0
   m_Name: Cylinder
   m_TagString: Untagged
@@ -2322,18 +2322,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1215680092
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1215680091}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8c1e50d2a26e1e84a82f4773795b3c64, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SceneChangeBtn
 --- !u!136 &1215680093
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -2429,6 +2417,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &1215680097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1215680091}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07f80292ec10fd4459ede87e0976c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneChangeBtn_P2P
 --- !u!4 &1222010979 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8308013953832270426, guid: 143441e46faadf644b9b09cb2c71f0d9, type: 3}
