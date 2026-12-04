@@ -16,6 +16,6 @@ public class SceneChangeBtn_Obstacle2 : Interactable
 
     public override void Interact()
     {
-        SceneManager.LoadScene("Phase3Puzzle");
+        LoadingScreen.GoToScene("Phase3Puzzle");
     }
 }

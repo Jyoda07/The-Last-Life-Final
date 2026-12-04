@@ -8,7 +8,7 @@ public class ExitDoor : Interactable
     {
         if(manager.puzzleSolved)
         {
-            SceneManager.LoadScene("Phase1Obstacle");
+            LoadingScreen.GoToScene("Phase1Obstacle");
         }
     }
 }

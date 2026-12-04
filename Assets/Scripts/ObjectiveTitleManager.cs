@@ -1,57 +1,58 @@
+
 using UnityEngine;
 using TMPro;
 using UnityEngine.SceneManagement;
 
-public class ObjectiveTitleManager : MonoBehaviour
+public class ObjectiveDisplay : MonoBehaviour
 {
-    [SerializeField] private TMP_Text objectiveTitle;
+    [SerializeField] private TMP_Text objectiveText;
 
     void OnEnable()
     {
-        SceneManager.activeSceneChanged += OnSceneChanged;
-        UpdateObjective(SceneManager.GetActiveScene().name);
+        SceneManager.activeSceneChanged += HandleSceneChange;
+        SetObjectiveText(SceneManager.GetActiveScene().name);
     }
 
     void OnDisable()
     {
-        SceneManager.activeSceneChanged -= OnSceneChanged;
+        SceneManager.activeSceneChanged -= HandleSceneChange;
     }
 
-    void OnSceneChanged(Scene oldScene, Scene newScene)
+    void HandleSceneChange(Scene oldScene, Scene newScene)
     {
-        UpdateObjective(newScene.name);
+        SetObjectiveText(newScene.name);
     }
 
-    void UpdateObjective(string scene)
+    void SetObjectiveText(string sceneName)
     {
-        switch (scene)
+        switch (sceneName)
         {
             case "StartPhase":
-                objectiveTitle.text = "Find the podium";
+                objectiveText.text = "Find the podium";
                 break;
 
             case "Phase1Puzzle":
-                objectiveTitle.text = "Solve the puzzle";
+                objectiveText.text = "Solve the puzzle";
                 break;
 
             case "Phase1Obstacle":
-                objectiveTitle.text = "Complete Parkour";
+                objectiveText.text = "Complete Parkour";
                 break;
 
             case "Phase2Puzzle":
-                objectiveTitle.text = "Escape Maze";
+                objectiveText.text = "Escape Maze";
                 break;
 
             case "Phase2Obstacle":
-                objectiveTitle.text = "Shoot All Targets";
+                objectiveText.text = "Shoot All Targets";
                 break;
 
             case "Phase3Puzzle":
-                objectiveTitle.text = "Adjust Samurai Positions";
+                objectiveText.text = "Adjust Samurai Positions";
                 break;
 
             default:
-                objectiveTitle.text = "";
+                objectiveText.text = "";
                 break;
         }
     }

@@ -16,11 +16,11 @@ public class Phase1PuzzleBtn : Interactable
         if (count == 0)
         {
             count = 1;
-            SceneManager.LoadScene("Phase1Puzzle");
+            LoadingScreen.GoToScene("Phase1Puzzle");
         }
         else if (count == 1)
         {
-            SceneManager.LoadScene("Phase2Obstacle");
+            LoadingScreen.GoToScene("Phase2Obstacle");
         }
     }
 }

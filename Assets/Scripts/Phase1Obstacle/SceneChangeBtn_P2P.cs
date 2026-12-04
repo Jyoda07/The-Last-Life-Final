@@ -4,6 +4,6 @@ public class SceneChangeBtn_P2P : Interactable
 {
     public override void Interact() 
     {
-        SceneManager.LoadScene("Phase2Puzzle");
+        LoadingScreen.GoToScene("Phase2Puzzle");
     }
 }

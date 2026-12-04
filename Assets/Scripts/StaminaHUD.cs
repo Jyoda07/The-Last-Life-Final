@@ -22,7 +22,7 @@ public class StaminaHUD : MonoBehaviour
         int count = segmentsContainer.childCount;
         segments = new Image[count];
 
-        for (int i=0; i< count; i++)
+        for (int i = 0; i < count; i++)
         {
             segments[i] =
                 segmentsContainer.GetChild(i).GetComponent<Image>();
@@ -34,7 +34,7 @@ public class StaminaHUD : MonoBehaviour
         float stamina = playermovement.NormalizedStamina;
         int activeSegments = Mathf.CeilToInt(stamina * segments.Length);
 
-        for (int i=0; i< segments.Length;i++)
+        for (int i = 0; i < segments.Length; i++)
         {
             segments[i].color = i < activeSegments ? activeColor : inactiveColor;
         }
@@ -43,10 +43,10 @@ public class StaminaHUD : MonoBehaviour
         staminaValue.text = percentage.ToString("00") + "%";
 
         if (stamina > 0.6f)
-            {
+        {
             staminaStatus.text = "NOMINAL";
             staminaStatus.color = activeColor;
-            }
+        }
         else if (stamina > 0.25f)
         {
             staminaStatus.text = "LOW";
