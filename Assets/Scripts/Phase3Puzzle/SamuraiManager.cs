@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 public class SamuraiManager : MonoBehaviour
 {
     public int solveCount = 0;
+    public bool isSolved = false;
 
     public void SamuraiSolved()
     {
@@ -11,7 +12,7 @@ public class SamuraiManager : MonoBehaviour
 
         if(solveCount==4)
         {
-            SceneManager.LoadScene("LastFight");
+            isSolved = true;
         }
     }
 }

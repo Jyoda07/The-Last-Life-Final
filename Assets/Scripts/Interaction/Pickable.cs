@@ -12,7 +12,8 @@ public class Pickable : Interactable
 
     public override void Interact()
     {
-        if(inventory.IsEmpty())
+
+        if (inventory.IsEmpty())
         {
             inventory.AddItem(itemData);
             Destroy(gameObject);

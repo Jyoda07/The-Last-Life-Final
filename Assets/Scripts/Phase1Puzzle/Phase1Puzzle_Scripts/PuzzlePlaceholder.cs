@@ -20,9 +20,17 @@ public class PuzzlePlaceholder : Interactable
             return;
         }
 
-        if(inventory.currentItem==requiredItem && puzzleManager.IsCorrect(inventory.currentItem))
+        if (inventory.currentItem==requiredItem && puzzleManager.IsCorrect(inventory.currentItem))
         {
+            
             GameObject placedMoon = Instantiate(inventory.currentItem.worldPrefab, puzzlePosition.position, Quaternion.Euler(0,0,180));
+
+            Pickable pickable = placedMoon.GetComponent<Pickable>();
+
+            if (pickable != null)
+            {
+                Destroy(pickable);
+            }
 
             puzzlePosition.position += Vector3.up * 0.2f;
 

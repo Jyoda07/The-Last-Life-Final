@@ -10,6 +10,10 @@ public class PuzzleManager : MonoBehaviour
 
     public bool IsCorrect(ItemData item)
     {
+        Debug.Log("Expected: " + correctOrder[currentIndex].name +
+              " | Trying: " + item.name +
+              " | Index: " + currentIndex);
+
         return item == correctOrder[currentIndex];
     }
 
