@@ -343,6 +343,7 @@ MonoBehaviour:
   maxHealth: 100
   currentHealth: 0
   spawner: {fileID: 0}
+  moveDown: 0
 --- !u!4 &2679190731386905098 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2774220344278030320, guid: d3a93a3a22d58f3468bce44ea4bd9c31, type: 3}
