@@ -4,6 +4,6 @@ public class PlaySceneLoader:MonoBehaviour
 {
     public void LoadPlayScene()
     {
-        SceneManager.LoadScene("StartPhase");
+        LoadingScreen.GoToScene("StartPhase");
     }
 }

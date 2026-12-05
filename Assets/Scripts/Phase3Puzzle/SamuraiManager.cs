@@ -1,5 +1,5 @@
+
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class SamuraiManager : MonoBehaviour
 {
@@ -10,9 +10,14 @@ public class SamuraiManager : MonoBehaviour
     {
         solveCount++;
 
-        if(solveCount==4)
+        if (solveCount == 4)
         {
             isSolved = true;
+
+            if (StoryPopup.instance != null)
+            {
+                StoryPopup.instance.ShowSecondStory();
+            }
         }
     }
 }
