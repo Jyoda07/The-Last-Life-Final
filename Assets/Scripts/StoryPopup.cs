@@ -16,6 +16,7 @@ public class StoryPopup : MonoBehaviour
     private GameObject[] hud;
     private bool[] hudStates;
     private bool isOpen;
+    private bool loadEndAfterClose;
 
     void Awake()
     {
@@ -44,6 +45,8 @@ public class StoryPopup : MonoBehaviour
 
     public void ShowFirstStory()
     {
+        loadEndAfterClose = false;
+
         storyTitle.text = "A STORY OF BETRAYAL";
         messageID.text = "001";
 
@@ -62,6 +65,8 @@ public class StoryPopup : MonoBehaviour
 
     public void ShowSecondStory()
     {
+        loadEndAfterClose = true;
+
         storyTitle.text = "THE RETURN";
         messageID.text = "002";
 
@@ -70,10 +75,10 @@ public class StoryPopup : MonoBehaviour
             "He stood against those who betrayed him, fought for the justice they tried to bury, and defeated them all.";
 
         closingText.text =
-            "After everything he had endured, he finally looked at his enemies and said:\"I BOUNCED BACK.\"\n\n";
+            "After everything he had endured, he finally looked at his enemies and said: I BOUNCED BACK.";
 
         finalText.text =
-            "\"I BOUNCED BACK.\"\n\nAnd this time, nobody could take his heart away.";
+            "And this time, nobody could take his heart away.";
 
         OpenStory();
     }
@@ -111,6 +116,11 @@ public class StoryPopup : MonoBehaviour
         for (int i = 0; i < hud.Length; i++)
         {
             hud[i].SetActive(hudStates[i]);
+        }
+
+        if (loadEndAfterClose)
+        {
+            SceneManager.LoadScene("TheEnd");
         }
     }
 }

@@ -1,6 +1,5 @@
 
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class Heart : Interactable
 {
@@ -11,6 +10,7 @@ public class Heart : Interactable
 
     private Vector3 targetPosition;
     private bool hasMoved = false;
+    private bool pickedUp = false;
 
     private void Start()
     {
@@ -36,9 +36,14 @@ public class Heart : Interactable
 
     public override void Interact()
     {
-        if (!hasMoved)
+        if (!hasMoved || pickedUp)
             return;
 
-        SceneManager.LoadScene("TheEnd");
+        pickedUp = true;
+
+        if (StoryPopup.instance != null)
+        {
+            StoryPopup.instance.ShowSecondStory();
+        }
     }
 }
