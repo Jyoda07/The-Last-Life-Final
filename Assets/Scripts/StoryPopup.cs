@@ -73,7 +73,7 @@ public class StoryPopup : MonoBehaviour
             "After everything he had endured, he finally looked at his enemies and said:\"I BOUNCED BACK.\"\n\n";
 
         finalText.text =
-            "\"I BOUNCED BACK.\"\n\nAnd this time, nobody could take his heart away.";
+            "And this time, nobody could take his heart away.";
 
         OpenStory();
     }
