@@ -27,7 +27,7 @@ EditorBuildSettings:
     path: Assets/Scenes/LastFight.unity
     guid: 9683928177fabf54ebb6d2fbde829ef4
   - enabled: 1
-    path: Assets/Scenes/Phase2Puzzle.unity
+    path: Assets/Scenes/Phase2puzzle.unity
     guid: 02b50da43c6a88445894882f6de69a0d
   - enabled: 1
     path: Assets/Scenes/LoadingScreen.unity

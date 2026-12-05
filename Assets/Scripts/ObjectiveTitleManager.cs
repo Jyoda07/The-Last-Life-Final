@@ -10,12 +10,15 @@ public class ObjectiveDisplay : MonoBehaviour
     void OnEnable()
     {
         SceneManager.activeSceneChanged += HandleSceneChange;
+        SamuraiManager.OnSamuraiComplete += UpdateHeartObjective;
+
         SetObjectiveText(SceneManager.GetActiveScene().name);
     }
 
     void OnDisable()
     {
         SceneManager.activeSceneChanged -= HandleSceneChange;
+        SamuraiManager.OnSamuraiComplete -= UpdateHeartObjective;
     }
 
     void HandleSceneChange(Scene oldScene, Scene newScene)
@@ -55,5 +58,10 @@ public class ObjectiveDisplay : MonoBehaviour
                 objectiveText.text = "";
                 break;
         }
+    }
+
+    void UpdateHeartObjective()
+    {
+        objectiveText.text = "Pick up your heart";
     }
 }
