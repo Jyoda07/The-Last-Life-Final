@@ -75,7 +75,7 @@ public class StoryPopup : MonoBehaviour
             "He stood against those who betrayed him, fought for the justice they tried to bury, and defeated them all.";
 
         closingText.text =
-            "After everything he had endured, he finally looked at his enemies and said: I BOUNCED BACK.";
+            "After everything he endured, he finally felt that he bounced back";
 
         finalText.text =
             "And this time, nobody could take his heart away.";
