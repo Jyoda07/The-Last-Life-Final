@@ -15,6 +15,8 @@ public class MusicManager : MonoBehaviour
     public AudioClip Phase2Obstacle;
     public AudioClip Phase2Puzzle;
     public AudioClip Phase3Puzzle;
+    public AudioClip LoadingScreen;
+
 
     void Awake()
     {
@@ -64,6 +66,9 @@ public class MusicManager : MonoBehaviour
                 break;
             case "Phase3Puzzle":
                 newClip = Phase3Puzzle;
+                break;
+            case "LoadingScreen":
+                newClip = LoadingScreen;
                 break;
             default:
                 Debug.LogWarning("No music assigned for this scene: " + scene.name);

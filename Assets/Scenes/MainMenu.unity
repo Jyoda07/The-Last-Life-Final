@@ -1084,7 +1084,8 @@ MonoBehaviour:
   Phase1Puzzle: {fileID: 8300000, guid: e269e65fa3389b14387b8de52acd610b, type: 3}
   Phase2Obstacle: {fileID: 8300000, guid: 0fb7f6ca09162c64a9a9e4012fafa45f, type: 3}
   Phase2Puzzle: {fileID: 8300000, guid: 08c89f18b5b2c1a4d92f5f8169809b1d, type: 3}
-  Phase3Puzzle: {fileID: 8300000, guid: 8cc941c454647e549b7f65b652ddb78f, type: 3}
+  Phase3Puzzle: {fileID: 8300000, guid: 9659ca165ec25e84eb0927a59382759b, type: 3}
+  LoadingScreen: {fileID: 8300000, guid: 35b3cbcaf69eb5d44bc1798a0da8e241, type: 3}
 --- !u!82 &1939232660
 AudioSource:
   m_ObjectHideFlags: 0
