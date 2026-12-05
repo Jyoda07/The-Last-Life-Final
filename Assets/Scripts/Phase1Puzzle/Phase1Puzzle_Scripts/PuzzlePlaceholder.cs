@@ -23,7 +23,8 @@ public class PuzzlePlaceholder : Interactable
         if (inventory.currentItem==requiredItem && puzzleManager.IsCorrect(inventory.currentItem))
         {
             
-            GameObject placedMoon = Instantiate(inventory.currentItem.worldPrefab, puzzlePosition.position, Quaternion.Euler(0,0,180));
+            GameObject placedMoon = Instantiate(inventory.currentItem.worldPrefab, puzzlePosition.position, Quaternion.Euler(-90,0,0
+                ));
 
             Pickable pickable = placedMoon.GetComponent<Pickable>();
 
